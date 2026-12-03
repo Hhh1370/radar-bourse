@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T12:44:39+00:00",
+  "generated_at_utc": "2026-12-03T16:49:01+00:00",
   "dashboard_status": "provisional",
   "title": "رادار بورس ایران",
   "subtitle": "نامزدهای تکنیکال و پوشش شواهد بنیادی؛ نه توصیهٔ خرید",
   "summary": {
     "universe_count": 741,
     "technical_analyzed": 741,
-    "technical_eligible": 689,
+    "technical_eligible": 686,
     "technical_errors": 0,
     "technical_validation_status": "relative_edge_but_mixed_absolute_returns",
     "technical_validation_generated_at_utc": "2026-10-14T13:05:20+00:00",
@@ -20,18 +20,18 @@
     "technical_candidates_shown": 10,
     "technical_main_count": 5,
     "technical_watch_count": 5,
-    "candidate_pool_ranked": 689,
-    "fundamental_scored_count": 649,
+    "candidate_pool_ranked": 686,
+    "fundamental_scored_count": 647,
     "fundamental_statement_scored_count": 0,
     "fundai_ratio_rows_available": 771,
     "fundai_ratio_snapshot_generated_at_utc": "2026-11-28T20:53:36+00:00",
-    "fundai_ratio_snapshot_age_hours": 87.9,
-    "fundai_ratio_matched_count": 651,
-    "fundai_ratio_scored_count": 649,
+    "fundai_ratio_snapshot_age_hours": 115.9,
+    "fundai_ratio_matched_count": 649,
+    "fundai_ratio_scored_count": 647,
     "fundai_ratio_history_companies": 609,
     "fundai_ratio_history_rows": 11020,
-    "fundai_ratio_history_matched_count": 530,
-    "fundai_ratio_history_scored_count": 517,
+    "fundai_ratio_history_matched_count": 529,
+    "fundai_ratio_history_scored_count": 516,
     "fundai_ratio_history_snapshot_generated_at_utc": "2026-10-14T12:06:31+00:00",
     "final_credit_grade_count": 0,
     "high_confidence_count": 6,
@@ -57,7 +57,7 @@
   },
   "sources": {
     "technical": {
-      "generated_at_utc": "2026-12-02T12:43:39.024321+00:00",
+      "generated_at_utc": "2026-12-03T16:48:19.355080+00:00",
       "label": "تاریخچهٔ قیمت نهایت‌نگر",
       "status": "موجود",
       "note": "Technical screening only, not a buy/sell recommendation. A separate historical walk-forward report at data/radar_validation.json recomputes the same rank at 12 past cutoffs and tests 20/60/120-session price returns. Interpret relative outperformance together with absolute returns and win rate; it is not proof of profitability. Dividends, transaction costs, slippage, delisting survivors and corporate-action adjustment quality remain limitations. Fundamental health, earnings quality and project ROI are not part of this technical-only score; full TSE/IFB coverage has not been independently verified. Walk-forward result: relative_edge_but_mixed_absolute_returns; 20-session top-quintile median return=-1.2872%, median win rate=40.39%. Relative excess is not proof of short-term profitability."
@@ -86,14 +86,14 @@
       "generated_at_utc": "2026-11-28T20:53:36+00:00",
       "label": "Fundai · نسبت‌های مالی TTM",
       "status": "نسبت‌های نسبی موجود؛ تحلیل کامل سالانه ناقص",
-      "note": "771 ردیف دریافت شد؛ 651 نماد با جهان تکنیکال تطبیق دارند؛ سن snapshot: 87.9 ساعت. امتیاز از مقایسهٔ صنعتی است و رتبهٔ اعتباری نهایی نیست. ",
+      "note": "771 ردیف دریافت شد؛ 649 نماد با جهان تکنیکال تطبیق دارند؛ سن snapshot: 115.9 ساعت. امتیاز از مقایسهٔ صنعتی است و رتبهٔ اعتباری نهایی نیست. ",
       "source_url": "https://fundai.ir/api/v1/fundamental/financial-ratio-filters/"
     },
     "fundai_ratio_history": {
       "generated_at_utc": "2026-10-14T12:06:31+00:00",
       "label": "Fundai · تاریخچهٔ نسبت‌های مالی",
       "status": "تاریخچهٔ عمومی موجود؛ روند تاریخی مقدماتی",
-      "note": "609 از 609 نماد؛ 11020 ردیف تاریخی؛ سن snapshot: 1176.6 ساعت. فقط دوره‌های دارای نوع گزارش، ماه/روز و سال قبل یکسان مقایسه می‌شوند؛ این تاریخچه جایگزین صورت مالی رسمی نیست.",
+      "note": "609 از 609 نماد؛ 11020 ردیف تاریخی؛ سن snapshot: 1204.7 ساعت. فقط دوره‌های دارای نوع گزارش، ماه/روز و سال قبل یکسان مقایسه می‌شوند؛ این تاریخچه جایگزین صورت مالی رسمی نیست.",
       "source_url": "https://fundai.ir/api/v1/fundamental/financial-ratio-history/"
     },
     "codal_channels": {
@@ -106,10 +106,10 @@
   "warnings": [
     "رتبه‌بندی در مقایسه با کل بازار برتری نسبی داشته، اما بازده مطلق/درصد معاملات مثبت برای افق ۲۰جلسه‌ای به معیار نرسیده است؛ برای معاملات کوتاه‌مدت تأیید نشده.",
     "دفتر کدال 4467 گزارش/اطلاعیهٔ یکتا نگه می‌دارد؛ اعداد قابل استخراج فعلاً از خلاصهٔ عمومی‌اند؛ در امتیاز مقدماتی تکنیکال‌محور اثر محدود دارند، اما جایگزین صورت مالی رسمی و کیفیت سود ساختاریافته نیستند.",
-    "برای صورت‌های مالی ساختاریافته امتیاز بنیادی مستقلی وجود ندارد؛ 649 امتیاز فعلی از نسبت‌های TTM و رتبه‌بندی نسبی Fundai است، نه تحلیل کامل صورت‌های مالی.",
-    "snapshot نسبت‌های Fundai حدود 87.9 ساعت عمر دارد؛ برای رتبه‌بندی جدید باید داده تازه شود.",
+    "برای صورت‌های مالی ساختاریافته امتیاز بنیادی مستقلی وجود ندارد؛ 647 امتیاز فعلی از نسبت‌های TTM و رتبه‌بندی نسبی Fundai است، نه تحلیل کامل صورت‌های مالی.",
+    "snapshot نسبت‌های Fundai حدود 115.9 ساعت عمر دارد؛ برای رتبه‌بندی جدید باید داده تازه شود.",
     "تاریخچهٔ نسبت‌های بنیادی فاندای قدیمی یا زمان آن نامشخص است؛ پیش از استفاده، منبع تازه شود.",
-    "پوشش معتبر پول حقیقی فقط برای 8 نماد از 689 نامزد تکنیکال موجود است؛ برای رتبهٔ نهایی کافی نیست.",
+    "پوشش معتبر پول حقیقی فقط برای 8 نماد از 686 نامزد تکنیکال موجود است؛ برای رتبهٔ نهایی کافی نیست.",
     "شواهد متنی کافی دربارهٔ طرح‌های توسعه در آرشیو فعلی کم است؛ نبود رکورد، به معنی نبود پروژه نیست.",
     "هنوز امتیاز کمیِ طرح توسعه با هزینه، زمان بهره‌برداری و شواهد گزارش‌سطحیِ اعتبارسنجی‌شده وجود ندارد؛ بنابراین رتبهٔ نهایی صادر نمی‌شود."
   ],
@@ -152,11 +152,11 @@
         "sell": null,
         "method": "confirmed 3-bar swing zones + ATR14; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 90.8,
       "risk_adjusted_score": 71.8,
-      "technical_rank_score": 75.31,
-      "relative_momentum_score": 70.39,
+      "technical_rank_score": 75.29,
+      "relative_momentum_score": 70.33,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -311,7 +311,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "خودرو و ساخت قطعات",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 77.0,
         "balance_sheet": 65.8,
@@ -331,7 +331,7 @@
       "fundamental_ratio_history_adjustment_weight_pct": 10,
       "fundamental_ratio_history_status": "available_same_duration_same_period_yoy_candidate",
       "fundamental_ratio_history_latest_comparison_date": "1405-03-31",
-      "fundamental_ratio_history_age_days": 164,
+      "fundamental_ratio_history_age_days": 165,
       "fundamental_ratio_history_quality": 1.0,
       "fundamental_ratio_history_matched_period_pairs": 3,
       "fundamental_ratio_history_metric_comparisons": 18,
@@ -365,7 +365,7 @@
         "component_scores": {
           "fundamental": 61.2,
           "earnings_quality": null,
-          "technical": 75.31,
+          "technical": 75.29,
           "money_flow": null,
           "projects": null
         },
@@ -412,9 +412,9 @@
         ]
       },
       "credit_score": 71.5,
-      "radar_rank_score": 75.31,
+      "radar_rank_score": 75.29,
       "radar_rank_components": {
-        "technical": 75.31,
+        "technical": 75.29,
         "fundamental": 61.2,
         "earnings_quality": null,
         "codal_summary": 95.0
@@ -730,7 +730,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
         "money_flow_scored": false,
@@ -757,7 +757,7 @@
         "reason": "",
         "source": "Nahayatnegar historical daily OHLC",
         "latest_price_date": "2026-12-02",
-        "data_age_days": 0,
+        "data_age_days": 1,
         "current_price": 8150.0,
         "atr14": 274.2857,
         "support_levels": [
@@ -779,11 +779,11 @@
         },
         "method": "confirmed 3-bar swing zones + ATR14; stop risk 0.75–3.0 ATR; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 86.4,
       "risk_adjusted_score": 76.4,
       "technical_rank_score": 73.84,
-      "relative_momentum_score": 58.33,
+      "relative_momentum_score": 58.31,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -925,7 +925,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "ماشین آلات و تجهیزات",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 81.7,
         "balance_sheet": 67.8,
@@ -945,7 +945,7 @@
       "fundamental_ratio_history_adjustment_weight_pct": 10,
       "fundamental_ratio_history_status": "available_same_duration_same_period_yoy_candidate",
       "fundamental_ratio_history_latest_comparison_date": "1405-03-31",
-      "fundamental_ratio_history_age_days": 164,
+      "fundamental_ratio_history_age_days": 165,
       "fundamental_ratio_history_quality": 1.0,
       "fundamental_ratio_history_matched_period_pairs": 3,
       "fundamental_ratio_history_metric_comparisons": 18,
@@ -1248,7 +1248,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
         "money_flow_scored": false,
@@ -1275,7 +1275,7 @@
         "reason": "",
         "source": "Nahayatnegar historical daily OHLC",
         "latest_price_date": "2026-12-02",
-        "data_age_days": 0,
+        "data_age_days": 1,
         "current_price": 15290.0,
         "atr14": 587.1429,
         "support_levels": [
@@ -1289,11 +1289,11 @@
         "sell": null,
         "method": "confirmed 3-bar swing zones + ATR14; stop risk 0.75–3.0 ATR; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 82.1,
       "risk_adjusted_score": 76.1,
-      "technical_rank_score": 73.55,
-      "relative_momentum_score": 59.11,
+      "technical_rank_score": 73.54,
+      "relative_momentum_score": 59.08,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -1420,7 +1420,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "استخراج کانه های فلزی",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 73.6,
         "balance_sheet": 94.3,
@@ -1474,7 +1474,7 @@
         "component_scores": {
           "fundamental": 70.8,
           "earnings_quality": null,
-          "technical": 73.55,
+          "technical": 73.54,
           "money_flow": null,
           "projects": null
         },
@@ -1521,9 +1521,9 @@
         ]
       },
       "credit_score": 72.8,
-      "radar_rank_score": 73.55,
+      "radar_rank_score": 73.54,
       "radar_rank_components": {
-        "technical": 73.55,
+        "technical": 73.54,
         "fundamental": 70.8,
         "earnings_quality": null,
         "codal_summary": 66.0
@@ -1839,7 +1839,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": false,
         "fundamental_ratio_history_used_in_score": false,
         "money_flow_scored": false,
@@ -1866,7 +1866,7 @@
         "reason": "",
         "source": "Nahayatnegar historical daily OHLC",
         "latest_price_date": "2026-12-02",
-        "data_age_days": 0,
+        "data_age_days": 1,
         "current_price": 6890.0,
         "atr14": 264.2857,
         "support_levels": [
@@ -1886,11 +1886,11 @@
         },
         "method": "confirmed 3-bar swing zones + ATR14; stop risk 0.75–3.0 ATR; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 80.3,
       "risk_adjusted_score": 74.3,
-      "technical_rank_score": 73.48,
-      "relative_momentum_score": 62.38,
+      "technical_rank_score": 73.46,
+      "relative_momentum_score": 62.31,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -2043,7 +2043,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "سایر محصولات کانی غیرفلزی",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 37.2,
         "balance_sheet": 50.0,
@@ -2063,7 +2063,7 @@
       "fundamental_ratio_history_adjustment_weight_pct": 10,
       "fundamental_ratio_history_status": "available_same_duration_same_period_yoy_candidate",
       "fundamental_ratio_history_latest_comparison_date": "1405-03-31",
-      "fundamental_ratio_history_age_days": 164,
+      "fundamental_ratio_history_age_days": 165,
       "fundamental_ratio_history_quality": 1.0,
       "fundamental_ratio_history_matched_period_pairs": 3,
       "fundamental_ratio_history_metric_comparisons": 18,
@@ -2097,7 +2097,7 @@
         "component_scores": {
           "fundamental": 34.9,
           "earnings_quality": null,
-          "technical": 73.48,
+          "technical": 73.46,
           "money_flow": null,
           "projects": null
         },
@@ -2144,9 +2144,9 @@
         ]
       },
       "credit_score": 63.2,
-      "radar_rank_score": 73.48,
+      "radar_rank_score": 73.46,
       "radar_rank_components": {
-        "technical": 73.48,
+        "technical": 73.46,
         "fundamental": 34.9,
         "earnings_quality": null,
         "codal_summary": 95.0
@@ -2462,7 +2462,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
         "money_flow_scored": false,
@@ -2489,7 +2489,7 @@
         "reason": "",
         "source": "Nahayatnegar historical daily OHLC",
         "latest_price_date": "2026-12-02",
-        "data_age_days": 0,
+        "data_age_days": 1,
         "current_price": 9150.0,
         "atr14": 309.2857,
         "support_levels": [],
@@ -2500,11 +2500,11 @@
         "sell": null,
         "method": "confirmed 3-bar swing zones + ATR14; stop risk 0.75–3.0 ATR; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 82.6,
       "risk_adjusted_score": 70.6,
-      "technical_rank_score": 73.44,
-      "relative_momentum_score": 68.74,
+      "technical_rank_score": 73.42,
+      "relative_momentum_score": 68.66,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -2646,7 +2646,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "استخراج کانه های فلزی",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 84.4,
         "balance_sheet": 77.3,
@@ -2666,7 +2666,7 @@
       "fundamental_ratio_history_adjustment_weight_pct": 10,
       "fundamental_ratio_history_status": "available_same_duration_same_period_yoy_candidate",
       "fundamental_ratio_history_latest_comparison_date": "1405-03-31",
-      "fundamental_ratio_history_age_days": 164,
+      "fundamental_ratio_history_age_days": 165,
       "fundamental_ratio_history_quality": 1.0,
       "fundamental_ratio_history_matched_period_pairs": 3,
       "fundamental_ratio_history_metric_comparisons": 18,
@@ -2700,7 +2700,7 @@
         "component_scores": {
           "fundamental": 81.3,
           "earnings_quality": null,
-          "technical": 73.44,
+          "technical": 73.42,
           "money_flow": null,
           "projects": null
         },
@@ -2747,9 +2747,9 @@
         ]
       },
       "credit_score": 75.5,
-      "radar_rank_score": 73.44,
+      "radar_rank_score": 73.42,
       "radar_rank_components": {
-        "technical": 73.44,
+        "technical": 73.42,
         "fundamental": 81.3,
         "earnings_quality": null,
         "codal_summary": null
@@ -3065,7 +3065,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
         "money_flow_scored": false,
@@ -3092,7 +3092,7 @@
         "reason": "",
         "source": "Nahayatnegar historical daily OHLC",
         "latest_price_date": "2026-12-02",
-        "data_age_days": 0,
+        "data_age_days": 1,
         "current_price": 16700.0,
         "atr14": 659.2857,
         "support_levels": [
@@ -3114,11 +3114,11 @@
         },
         "method": "confirmed 3-bar swing zones + ATR14; stop risk 0.75–3.0 ATR; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 83.7,
       "risk_adjusted_score": 75.7,
-      "technical_rank_score": 72.97,
-      "relative_momentum_score": 57.02,
+      "technical_rank_score": 72.95,
+      "relative_momentum_score": 56.93,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -3264,7 +3264,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "رایانه و فعالیت های وابسته به آن",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 89.1,
         "balance_sheet": 77.8,
@@ -3284,7 +3284,7 @@
       "fundamental_ratio_history_adjustment_weight_pct": 10,
       "fundamental_ratio_history_status": "available_same_duration_same_period_yoy_candidate",
       "fundamental_ratio_history_latest_comparison_date": "1405-03-31",
-      "fundamental_ratio_history_age_days": 164,
+      "fundamental_ratio_history_age_days": 165,
       "fundamental_ratio_history_quality": 1.0,
       "fundamental_ratio_history_matched_period_pairs": 3,
       "fundamental_ratio_history_metric_comparisons": 18,
@@ -3318,7 +3318,7 @@
         "component_scores": {
           "fundamental": 76.9,
           "earnings_quality": null,
-          "technical": 72.97,
+          "technical": 72.95,
           "money_flow": null,
           "projects": null
         },
@@ -3365,9 +3365,9 @@
         ]
       },
       "credit_score": 74.0,
-      "radar_rank_score": 72.97,
+      "radar_rank_score": 72.95,
       "radar_rank_components": {
-        "technical": 72.97,
+        "technical": 72.95,
         "fundamental": 76.9,
         "earnings_quality": null,
         "codal_summary": 97.0
@@ -3679,7 +3679,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
         "money_flow_scored": false,
@@ -3715,11 +3715,11 @@
         "sell": null,
         "method": "confirmed 3-bar swing zones + ATR14; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 84.7,
       "risk_adjusted_score": 72.7,
-      "technical_rank_score": 72.93,
-      "relative_momentum_score": 60.87,
+      "technical_rank_score": 72.91,
+      "relative_momentum_score": 60.8,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -3866,7 +3866,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "سرمایه گذاری ها",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 87.5,
         "balance_sheet": 51.9,
@@ -3920,7 +3920,7 @@
         "component_scores": {
           "fundamental": 80.4,
           "earnings_quality": null,
-          "technical": 72.93,
+          "technical": 72.91,
           "money_flow": null,
           "projects": null
         },
@@ -3967,9 +3967,9 @@
         ]
       },
       "credit_score": 74.9,
-      "radar_rank_score": 72.93,
+      "radar_rank_score": 72.91,
       "radar_rank_components": {
-        "technical": 72.93,
+        "technical": 72.91,
         "fundamental": 80.4,
         "earnings_quality": null,
         "codal_summary": 97.0
@@ -4285,7 +4285,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": false,
         "fundamental_ratio_history_used_in_score": false,
         "money_flow_scored": false,
@@ -4321,11 +4321,11 @@
         "sell": null,
         "method": "confirmed 3-bar swing zones + ATR14; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 87.4,
       "risk_adjusted_score": 68.4,
-      "technical_rank_score": 72.9,
-      "relative_momentum_score": 69.37,
+      "technical_rank_score": 72.88,
+      "relative_momentum_score": 69.26,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -4480,7 +4480,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "مواد و محصولات دارویی",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 45.9,
         "balance_sheet": 66.0,
@@ -4500,7 +4500,7 @@
       "fundamental_ratio_history_adjustment_weight_pct": 10,
       "fundamental_ratio_history_status": "available_same_duration_same_period_yoy_candidate",
       "fundamental_ratio_history_latest_comparison_date": "1404-09-30",
-      "fundamental_ratio_history_age_days": 346,
+      "fundamental_ratio_history_age_days": 347,
       "fundamental_ratio_history_quality": 0.367,
       "fundamental_ratio_history_matched_period_pairs": 2,
       "fundamental_ratio_history_metric_comparisons": 12,
@@ -4534,7 +4534,7 @@
         "component_scores": {
           "fundamental": 48.5,
           "earnings_quality": null,
-          "technical": 72.9,
+          "technical": 72.88,
           "money_flow": null,
           "projects": null
         },
@@ -4581,9 +4581,9 @@
         ]
       },
       "credit_score": 66.4,
-      "radar_rank_score": 72.9,
+      "radar_rank_score": 72.88,
       "radar_rank_components": {
-        "technical": 72.9,
+        "technical": 72.88,
         "fundamental": 48.5,
         "earnings_quality": null,
         "codal_summary": 95.0
@@ -4803,7 +4803,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
         "money_flow_scored": false,
@@ -4830,7 +4830,7 @@
         "reason": "",
         "source": "Nahayatnegar historical daily OHLC",
         "latest_price_date": "2026-12-02",
-        "data_age_days": 0,
+        "data_age_days": 1,
         "current_price": 5020.0,
         "atr14": 197.1429,
         "support_levels": [
@@ -4850,7 +4850,7 @@
         },
         "method": "confirmed 3-bar swing zones + ATR14; stop risk 0.75–3.0 ATR; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 83.2,
       "risk_adjusted_score": 72.2,
       "technical_rank_score": 72.82,
@@ -4973,7 +4973,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "بیمه و صندوق بازنشستگی به جز تامین اجتماعی",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 68.3,
         "balance_sheet": 53.6,
@@ -4993,7 +4993,7 @@
       "fundamental_ratio_history_adjustment_weight_pct": 10,
       "fundamental_ratio_history_status": "available_same_duration_same_period_yoy_candidate",
       "fundamental_ratio_history_latest_comparison_date": "1405-03-31",
-      "fundamental_ratio_history_age_days": 164,
+      "fundamental_ratio_history_age_days": 165,
       "fundamental_ratio_history_quality": 1.0,
       "fundamental_ratio_history_matched_period_pairs": 3,
       "fundamental_ratio_history_metric_comparisons": 18,
@@ -5248,7 +5248,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
         "money_flow_scored": false,
@@ -5284,11 +5284,11 @@
         "sell": null,
         "method": "confirmed 3-bar swing zones + ATR14; TP1 minimum reward/risk 1.3; daily close reference"
       },
-      "data_age_days": 0,
+      "data_age_days": 1,
       "technical_score": 86.2,
       "risk_adjusted_score": 82.2,
-      "technical_rank_score": 72.78,
-      "relative_momentum_score": 42.14,
+      "technical_rank_score": 72.76,
+      "relative_momentum_score": 42.08,
       "technical_factor_scores": {
         "multi_timeframe_trend": 100.0,
         "daily_market_structure": 94.0,
@@ -5428,7 +5428,7 @@
       "fundamental_ratio_quality": 1.0,
       "fundamental_ratio_industry": "تولیدکنندگان محصولات بهداشتی",
       "fundamental_ratio_report_date": "1405-06-31",
-      "fundamental_ratio_age_days": 71,
+      "fundamental_ratio_age_days": 72,
       "fundamental_ratio_components": {
         "profitability": 69.2,
         "balance_sheet": 22.3,
@@ -5448,7 +5448,7 @@
       "fundamental_ratio_history_adjustment_weight_pct": 10,
       "fundamental_ratio_history_status": "available_same_duration_same_period_yoy_candidate",
       "fundamental_ratio_history_latest_comparison_date": "1405-03-31",
-      "fundamental_ratio_history_age_days": 164,
+      "fundamental_ratio_history_age_days": 165,
       "fundamental_ratio_history_quality": 1.0,
       "fundamental_ratio_history_matched_period_pairs": 3,
       "fundamental_ratio_history_metric_comparisons": 18,
@@ -5482,7 +5482,7 @@
         "component_scores": {
           "fundamental": 50.5,
           "earnings_quality": null,
-          "technical": 72.78,
+          "technical": 72.76,
           "money_flow": null,
           "projects": null
         },
@@ -5529,9 +5529,9 @@
         ]
       },
       "credit_score": 66.8,
-      "radar_rank_score": 72.78,
+      "radar_rank_score": 72.76,
       "radar_rank_components": {
-        "technical": 72.78,
+        "technical": 72.76,
         "fundamental": 50.5,
         "earnings_quality": null,
         "codal_summary": null
@@ -5655,7 +5655,7 @@
         "fundamental_scored": true,
         "fundamental_score_is_proxy": true,
         "fundamental_ratio_snapshot_matched": true,
-        "fundamental_ratio_report_age_days": 71,
+        "fundamental_ratio_report_age_days": 72,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
         "money_flow_scored": false,
@@ -5668,7 +5668,7 @@
       }
     }
   ],
-  "all_candidate_count": 689,
+  "all_candidate_count": 686,
   "recent_evidence": [
     {
       "symbol": "صبا",
