@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-13T06:04:54+00:00",
+  "generated_at_utc": "2026-12-13T06:48:23+00:00",
   "dashboard_status": "provisional",
   "title": "رادار بورس ایران",
   "subtitle": "نامزدهای تکنیکال و پوشش شواهد بنیادی؛ نه توصیهٔ خرید",
@@ -25,7 +25,7 @@
     "fundamental_statement_scored_count": 0,
     "fundai_ratio_rows_available": 774,
     "fundai_ratio_snapshot_generated_at_utc": "2026-12-13T05:11:48+00:00",
-    "fundai_ratio_snapshot_age_hours": 0.9,
+    "fundai_ratio_snapshot_age_hours": 1.6,
     "fundai_ratio_matched_count": 650,
     "fundai_ratio_scored_count": 650,
     "fundai_ratio_history_companies": 609,
@@ -34,12 +34,12 @@
     "fundai_ratio_history_scored_count": 518,
     "fundai_ratio_history_snapshot_generated_at_utc": "2026-10-14T12:06:31+00:00",
     "final_credit_grade_count": 0,
-    "high_confidence_count": 5,
-    "money_flow_12m_scored_count": 8,
-    "money_flow_history_requests_attempted": 0,
-    "money_flow_history_responses": 0,
-    "money_flow_12m_verified_in_source": 0,
-    "money_flow_source_status": "proxied_via_brsapi",
+    "high_confidence_count": 107,
+    "money_flow_12m_scored_count": 118,
+    "money_flow_history_requests_attempted": 128,
+    "money_flow_history_responses": 127,
+    "money_flow_12m_verified_in_source": 118,
+    "money_flow_source_status": "verified_12m_history_available",
     "codal_disclosure_links": 791,
     "channel_evidence_rows": 1134,
     "project_evidence_rows": 5,
@@ -70,30 +70,30 @@
       "source_url": "https://github.com/Hhh1370/radar-bourse/blob/main/data/radar_validation.json"
     },
     "money_flow": {
-      "generated_at_utc": "2026-11-21T21:27:45.183352+00:00",
+      "generated_at_utc": "2026-12-13T06:13:49.547480+00:00",
       "label": "پول حقیقی/حقوقی ۱۲ماهه",
-      "status": "پوشش ۱۲ماهه تأییدشده برای 8 نماد",
-      "note": "Client-type history retrieved through BrsApi when configured; direct GitHub-runner TSETMC calls are bypassed.",
+      "status": "پوشش ۱۲ماهه تأییدشده برای 118 نماد",
+      "note": "Fundai snapshot tickers with numeric IDs: 774; flow requests attempted: 128; history responses: 127; 12-month histories verified: 118. دریافت تاریخچهٔ پول حقیقی ناموفق: all public TSETMC client-type paths failed: all usable TSETMC hosts failed: request failed: The read operation timed out; old.tsetmc.com: URLError: <urlopen error timed out>; old.t",
       "source_url": "https://cdn.tsetmc.com/api/ClientType/GetClientTypeHistory/{insCode}"
     },
     "fundamental": {
-      "generated_at_utc": "2026-11-21T21:27:45.183352+00:00",
+      "generated_at_utc": "2026-12-13T06:13:49.547480+00:00",
       "label": "BrsApi / صورت‌های مالی ساختاریافته",
       "status": "ناقص",
-      "note": "Research screener only, not investment advice. TSETMC CDN may geo-block GitHub runners. Do not interpret an unscored/missing layer as neutral. Coverage of every active TSE/IFB ordinary share is not independently verified."
+      "note": "This mode uses public Codal/Telegram links and attempts direct TSETMC client-type history through the CDN mirror and primary host. A 12-month money-flow score is admitted only when at least 252 sessions, adequate calendar span, fresh dates, and valid real-person values are present. Official financial tables are scored only after they are parsed; otherwise their scores remain unavailable. Provider preflight status: Paid-provider preflight failed; used public-only mode instead. request failed: HTTP Error 403: Forbidden. A key receiving HTTP 402 needs an entitled provider subscription/quota; adding the same key again will not fix access."
     },
     "fundai_ratios": {
       "generated_at_utc": "2026-12-13T05:11:48+00:00",
       "label": "Fundai · نسبت‌های مالی TTM",
       "status": "نسبت‌های نسبی موجود؛ تحلیل کامل سالانه ناقص",
-      "note": "774 ردیف دریافت شد؛ 650 نماد با جهان تکنیکال تطبیق دارند؛ سن snapshot: 0.9 ساعت. امتیاز از مقایسهٔ صنعتی است و رتبهٔ اعتباری نهایی نیست. ",
+      "note": "774 ردیف دریافت شد؛ 650 نماد با جهان تکنیکال تطبیق دارند؛ سن snapshot: 1.6 ساعت. امتیاز از مقایسهٔ صنعتی است و رتبهٔ اعتباری نهایی نیست. ",
       "source_url": "https://fundai.ir/api/v1/fundamental/financial-ratio-filters/"
     },
     "fundai_ratio_history": {
       "generated_at_utc": "2026-10-14T12:06:31+00:00",
       "label": "Fundai · تاریخچهٔ نسبت‌های مالی",
       "status": "تاریخچهٔ عمومی موجود؛ روند تاریخی مقدماتی",
-      "note": "609 از 609 نماد؛ 11020 ردیف تاریخی؛ سن snapshot: 1434.0 ساعت. فقط دوره‌های دارای نوع گزارش، ماه/روز و سال قبل یکسان مقایسه می‌شوند؛ این تاریخچه جایگزین صورت مالی رسمی نیست.",
+      "note": "609 از 609 نماد؛ 11020 ردیف تاریخی؛ سن snapshot: 1434.7 ساعت. فقط دوره‌های دارای نوع گزارش، ماه/روز و سال قبل یکسان مقایسه می‌شوند؛ این تاریخچه جایگزین صورت مالی رسمی نیست.",
       "source_url": "https://fundai.ir/api/v1/fundamental/financial-ratio-history/"
     },
     "codal_channels": {
@@ -108,7 +108,7 @@
     "دفتر کدال 5321 گزارش/اطلاعیهٔ یکتا نگه می‌دارد؛ اعداد قابل استخراج فعلاً از خلاصهٔ عمومی‌اند؛ در امتیاز مقدماتی تکنیکال‌محور اثر محدود دارند، اما جایگزین صورت مالی رسمی و کیفیت سود ساختاریافته نیستند.",
     "برای صورت‌های مالی ساختاریافته امتیاز بنیادی مستقلی وجود ندارد؛ 650 امتیاز فعلی از نسبت‌های TTM و رتبه‌بندی نسبی Fundai است، نه تحلیل کامل صورت‌های مالی.",
     "تاریخچهٔ نسبت‌های بنیادی فاندای قدیمی یا زمان آن نامشخص است؛ پیش از استفاده، منبع تازه شود.",
-    "پوشش معتبر پول حقیقی فقط برای 8 نماد از 686 نامزد تکنیکال موجود است؛ برای رتبهٔ نهایی کافی نیست.",
+    "پوشش معتبر پول حقیقی فقط برای 118 نماد از 686 نامزد تکنیکال موجود است؛ برای رتبهٔ نهایی کافی نیست.",
     "هنوز امتیاز کمیِ طرح توسعه با هزینه، زمان بهره‌برداری و شواهد گزارش‌سطحیِ اعتبارسنجی‌شده وجود ندارد؛ بنابراین رتبهٔ نهایی صادر نمی‌شود."
   ],
   "methodology": {
@@ -349,7 +349,7 @@
         "debt_to_equity": 1.228
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "other_or_unconfirmed",
       "credit_assessment": {
         "provisional_score": 70.9,
@@ -424,11 +424,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "اطلاعیه کدال | بورس تریدر 🏷️ #دحاوی 🏛️ الحاوی 📌 #صورت_های_مالی_میان_دوره_ای 📋 اطلاعات و صورت های مالی میاندوره ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت تدبیر آتیه بزرگمهر) 🔗 لینک اطلاعیه 📆 ۱۴۰۵/۰۹/۰۷ ۱۶:۲۹:۰۰ ━━━━━━━━━━━━━━━ 🌐 Bourse-Trader.ir 🆔 @CodalBourseTrader 20 views 13:00 📋 اطلاعیه 📕 PDF 📘 Excel 🔗 ",
+          "date": "2026-11-28T13:00:09+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=CRLwsRFHiYQQQaQQQJ4TWPRZLJiw%3D%3D&rt=2&let=6&ct=0&ft=-1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
@@ -960,7 +968,7 @@
         "debt_to_equity": 0.906
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
         "provisional_score": 75.9,
@@ -1035,11 +1043,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "اطلاعیه کدال | بورس تریدر 🏷️ #لخزر 🏛️ صنعتی پارس خزر 📌 #صورت_های_مالی_میان_دوره_ای 📋 اطلاعات و صورت های مالی میاندوره ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده) 🔗 لینک اطلاعیه 📆 ۱۴۰۵/۰۸/۱۳ ۱۸:۵۲:۵۱ ━━━━━━━━━━━━━━━ 🌐 Bourse-Trader.ir 🆔 @CodalBourseTrader 29 views 15:24 📋 اطلاعیه 📕 PDF 📘 Excel 🔗 TSETMC 📊 سابقه 📈 چ",
+          "date": "2026-11-04T15:24:05+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQrTgFQQQQaQQQLDyQpWuU3xeEfFQ%3D%3D&rt=0&let=6&ct=0&ft=-1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
@@ -1507,7 +1523,7 @@
         "debt_to_equity": 0.831
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
         "provisional_score": 73.9,
@@ -1582,11 +1598,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "اطلاعیه کدال | بورس تریدر 🏷️ #کاذر 🏛️ فرآورده های نسوز آذر 📌 #صورت_های_مالی_میان_دوره_ای 📋 اطلاعات و صورت های مالی میاندوره ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده) 🔗 لینک اطلاعیه 📆 ۱۴۰۵/۰۷/۳۰ ۱۹:۳۵:۳۷ ━━━━━━━━━━━━━━━ 🌐 Bourse-Trader.ir 🆔 @CodalBourseTrader 42 views 16:06 📋 اطلاعیه 📕 PDF 📘 Excel 🔗 TSETMC 📊 ساب",
+          "date": "2026-10-22T16:06:09+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=DcjLY0o5PXwqxfhmf6WkXQ%3D%3D&rt=0&let=6&ct=0&ft=-1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
@@ -2106,7 +2130,7 @@
         "debt_to_equity": 0.031
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "other_or_unconfirmed",
       "credit_assessment": {
         "provisional_score": 74.5,
@@ -2181,11 +2205,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "کدال۳۶۰ #وفتخار اطلاعات و #صورت های_مالی_میاندوره ای #دوره_6_ماهه منتهی به 1405/06/31 (حسابرسی شده) شرکت #سرمایه_گذاری_افتخار_سهام ▪️ شرکت سرمایه گذاری افتخار سهام در دوره 6 ماهه منتهی به 1405/06/31 به ازای هر سهم 1,288 ریال سود شناسایی کرده است، که نسبت به مدت مشابه سال قبل 485 درصد افزایش داشته است. ▪️ «وفتخار» با سر",
+          "date": "2026-11-07T15:56:55+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=8Ci35zWyplCKFs1b786Fhw%3D%3D&rt=2&let=6&ct=0&ft=-1&sheetId=1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
@@ -2612,7 +2644,7 @@
         "debt_to_equity": 1.407
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
         "provisional_score": 68.2,
@@ -2687,11 +2719,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "اطلاعیه کدال | بورس تریدر 🏷️ #غگلستا 🏛️ شیر پاستوریزه پگاه گلستان 📌 #صورت_های_مالی_میان_دوره_ای 📋 اطلاعات و صورت های مالی میاندوره ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)(اصلاحیه) 🔗 لینک اطلاعیه 📆 ۱۴۰۵/۰۸/۱۳ ۱۳:۵۸:۱۶ ━━━━━━━━━━━━━━━ 🌐 Bourse-Trader.ir 🆔 @CodalBourseTrader 16 views 10:30 📋 اطلاعیه 📕 PDF 📘 Exce",
+          "date": "2026-11-04T10:30:11+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=QudZxwj3P5TIH27yZq8QRQ%3D%3D&rt=0&let=6&ct=0&ft=-1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
@@ -3170,7 +3210,7 @@
         "debt_to_equity": 0.595
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
         "provisional_score": 74.8,
@@ -3245,11 +3285,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "کدال۳۶۰ #رافزا اطلاعات و #صورت های_مالی_میاندوره ای #دوره_6_ماهه منتهی به 1405/06/31 (حسابرسی شده) شرکت #رایان_هم_افزا ▪️ شرکت رایان هم افزا در دوره 6 ماهه منتهی به 1405/06/31 ضمن ثبت افزایش سرمایه 85 درصد ، در این دوره به ازای هر سهم 1,447 ریال سود محقق کرده است. ▪️ «رافزا» با سرمایه ثبت شده 3,700,000 میلیون ریال طی ع",
+          "date": "2026-11-18T17:55:45+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=DuZnwncyeLRJBh5NriOjOw%3D%3D&rt=5&let=6&ct=0&ft=-1&sheetId=1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
@@ -3749,7 +3797,7 @@
         "debt_to_equity": 0.029
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
         "provisional_score": 69.4,
@@ -3824,10 +3872,10 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
       "financial_reports": [],
       "important_disclosures": [],
       "channel_evidence": [
@@ -4162,7 +4210,7 @@
         "debt_to_equity": 0.813
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "other_or_unconfirmed",
       "credit_assessment": {
         "provisional_score": 71.6,
@@ -4237,11 +4285,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "اطلاعیه کدال | بورس تریدر 🏷️ #بهامرز 🏛️ بیمه زندگی هامرز 📌 #صورت_های_مالی_میان_دوره_ای 📋 اطلاعات و صورت های مالی میاندوره ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) 🔗 لینک اطلاعیه 📆 ۱۴۰۵/۰۸/۳۰ ۲۲:۳۲:۰۳ ━━━━━━━━━━━━━━━ 🌐 Bourse-Trader.ir 🆔 @CodalBourseTrader 7 views 19:03 📋 اطلاعیه 📕 PDF 📘 Excel 🔗 TSETMC 📊 سابقه 📈",
+          "date": "2026-11-21T19:03:05+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=4MvXbdGzFZIndyCLqeELcA%3D%3D&rt=6&let=6&ct=0&ft=-1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
@@ -4764,7 +4820,7 @@
         "debt_to_equity": 0.747
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
         "provisional_score": 70.4,
@@ -4839,11 +4895,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "اطلاعیه کدال | بورس تریدر 🏷️ #فنر 🏛️ پارس فنر 📌 #صورت_های_مالی_میان_دوره_ای 📋 اطلاعات و صورت های مالی میاندوره ای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) 🔗 لینک اطلاعیه 📆 ۱۴۰۵/۰۹/۱۴ ۱۷:۵۱:۰۹ ━━━━━━━━━━━━━━━ 🌐 Bourse-Trader.ir 🆔 @CodalBourseTrader 27 views 14:27 📋 اطلاعیه 📕 PDF 📘 Excel 🔗 TSETMC 📊 سابقه 📈 چا",
+          "date": "2026-12-05T14:27:03+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=OOObOOOFMjzxTqys4gkohnPuMHpQ%3D%3D&rt=0&let=6&ct=0&ft=-1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
@@ -5340,7 +5404,7 @@
         "debt_to_equity": 1.787
       },
       "money_flow_score": null,
-      "money_flow_status": "دریافت تاریخچهٔ حقیقی/حقوقی ناموفق",
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
         "provisional_score": 70.1,
@@ -5415,11 +5479,19 @@
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": null,
+      "money_flow_history_rows": 0,
       "money_flow_full_year_coverage": false,
       "money_flow_latest_date": "",
-      "money_flow_error": "BrsApi failed twice consecutively: request failed: HTTP Error 402: Payment Required",
-      "financial_reports": [],
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
+      "financial_reports": [
+        {
+          "title": "کدال۳۶۰ #کلوند اطلاعات و #صورت های_مالی_میاندوره ای #دوره_6_ماهه منتهی به 1405/06/31 (حسابرسی شده) شرکت #کاشی_و_سرامیک_الوند ▪️ شرکت کاشی و سرامیک الوند در دوره 6 ماهه منتهی به 1405/06/31 به ازای هر سهم 773 ریال سود شناسایی کرده است، که نسبت به مدت مشابه سال قبل 207 درصد افزایش داشته است. ▪️ «کلوند» با سرمایه ثبت شده 5",
+          "date": "2026-11-18T13:36:34+00:00",
+          "url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=rjrBkQHrLHcvjX0NCqpVmA%3D%3D&rt=0&let=6&ct=0&ft=-1&sheetId=1",
+          "detail_status": "detail_fetch_failed_or_unparsed",
+          "ratios": null
+        }
+      ],
       "important_disclosures": [],
       "channel_evidence": [
         {
