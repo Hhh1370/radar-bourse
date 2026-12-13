@@ -1,4 +1,1067 @@
 {
-  "updated_at_utc": "2026-11-21T21:27:45.213988+00:00",
-  "symbols": {}
+  "updated_at_utc": "2026-12-13T06:13:49.547480+00:00",
+  "symbols": {
+    "آ س پ": {
+      "ins_code": "17617474823279712",
+      "isin": "IRO3ASPZ00013",
+      "ticker_tsetmc": "آ س پ",
+      "company_tsetmc": "آ.س.پ (سهامی خاص)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "آباد": {
+      "ins_code": "59612098290740355",
+      "isin": "IRO1ABAD00013",
+      "ticker_tsetmc": "آباد",
+      "company_tsetmc": "گردشگری آبادگران ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "آبادا": {
+      "ins_code": "37661500521100963",
+      "isin": "IRO1NBAB00013",
+      "ticker_tsetmc": "آبادا",
+      "company_tsetmc": "تولید نیروی برق آبادان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "آردینه": {
+      "ins_code": "9956888831468521",
+      "isin": "IRO3ARDZ00013",
+      "ticker_tsetmc": "آردینه",
+      "company_tsetmc": "نشاسته و گلوکز آردینه",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "آریا": {
+      "ins_code": "55127657985997520",
+      "isin": "IRO3APOZ00013",
+      "ticker_tsetmc": "آریا",
+      "company_tsetmc": "پلیمر آریا ساسول",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "آسیا": {
+      "ins_code": "51106317433079213",
+      "isin": "IRO1ASIA00013",
+      "ticker_tsetmc": "آسیا",
+      "company_tsetmc": "بیمه آسیا",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "آلومینا": {
+      "ins_code": "18661507395759423",
+      "isin": "IRO1ALMN00013",
+      "ticker_tsetmc": "آلومینا",
+      "company_tsetmc": "آلومینای ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اتکام": {
+      "ins_code": "27405735172634593",
+      "isin": "IRO1ETKA00013",
+      "ticker_tsetmc": "اتکام",
+      "company_tsetmc": "بیمه اتکائی امین (سهامی خاص)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اتکای": {
+      "ins_code": "39751275523025334",
+      "isin": "IRO3ETKZ00013",
+      "ticker_tsetmc": "اتکای",
+      "company_tsetmc": "بیمه اتکائی ایرانیان(سهامی عام در شرف تاسیس)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اخابر": {
+      "ins_code": "22811176775480091",
+      "isin": "IRO1MKBT00013",
+      "ticker_tsetmc": "اخابر",
+      "company_tsetmc": "مخابرات ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اخشان": {
+      "ins_code": "67868738676326187",
+      "isin": "IRO3AKHZ00013",
+      "ticker_tsetmc": "اخشان",
+      "company_tsetmc": "اخشان خراسان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اردستان": {
+      "ins_code": "35331248532537562",
+      "isin": "IRO1ARDS00013",
+      "ticker_tsetmc": "اردستان",
+      "company_tsetmc": "سیمان اردستان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ارفع": {
+      "ins_code": "59266699437480384",
+      "isin": "IRO3ARFZ00013",
+      "ticker_tsetmc": "ارفع",
+      "company_tsetmc": "آهن و فولاد ارفع (سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اسیاتک": {
+      "ins_code": "14079693677610396",
+      "isin": "IRO1ASTC00013",
+      "ticker_tsetmc": "اسیاتک",
+      "company_tsetmc": "انتقال داده های آسیاتک",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اعتلا": {
+      "ins_code": "36773155987365094",
+      "isin": "IRO3ETLZ00013",
+      "ticker_tsetmc": "اعتلا",
+      "company_tsetmc": "سرمایه گذاری اعتلاء البرز",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "افرا": {
+      "ins_code": "52792903131341205",
+      "isin": "IRO3AFRZ00013",
+      "ticker_tsetmc": "افرا",
+      "company_tsetmc": "افرانت",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "افق": {
+      "ins_code": "49502666250908008",
+      "isin": "IRO1OFOG00013",
+      "ticker_tsetmc": "افق",
+      "company_tsetmc": "فروشگاه های زنجیره ای افق کوروش",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "البرز": {
+      "ins_code": "70270965300262393",
+      "isin": "IRO1BALB00013",
+      "ticker_tsetmc": "البرز",
+      "company_tsetmc": "بیمه البرز",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "الکتروماد": {
+      "ins_code": "383529400851043",
+      "isin": "IRO3MAAZ00013",
+      "ticker_tsetmc": "الکتروماد",
+      "company_tsetmc": "صنایع الکترونیک مادیران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "امید": {
+      "ins_code": "18599703143458101",
+      "isin": "IRO1OMID00013",
+      "ticker_tsetmc": "امید",
+      "company_tsetmc": "تامین سرمایه امید",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "امین": {
+      "ins_code": "58873907630765023",
+      "isin": "IRO1TSAN00013",
+      "ticker_tsetmc": "امین",
+      "company_tsetmc": "تامین سرمایه امین",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "انتخاب": {
+      "ins_code": "10236455588057352",
+      "isin": "IRO3EELZ00013",
+      "ticker_tsetmc": "انتخاب",
+      "company_tsetmc": "انتخاب الکترونیک آرمان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "انرژی": {
+      "ins_code": "49641108336531623",
+      "isin": "IRO1BENC00013",
+      "ticker_tsetmc": "انرژی",
+      "company_tsetmc": "بورس انرژی ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اوان": {
+      "ins_code": "69847139870135237",
+      "isin": "IRO3MOBZ00013",
+      "ticker_tsetmc": "اوان",
+      "company_tsetmc": "مبین وان کیش",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اپال": {
+      "ins_code": "655060129740445",
+      "isin": "IRO1OPAL00013",
+      "ticker_tsetmc": "اپال",
+      "company_tsetmc": "فراوری معدنی اپال کانی پارس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "اپرداز": {
+      "ins_code": "63830424809501048",
+      "isin": "IRO3APDZ00013",
+      "ticker_tsetmc": "اپرداز",
+      "company_tsetmc": "آتیه داده پرداز",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بالاس": {
+      "ins_code": "8646067353086740",
+      "isin": "IRO3BLSZ00013",
+      "ticker_tsetmc": "بالاس",
+      "company_tsetmc": "خدمات مهندسی ساختمان و تأسیسات راه آهن(سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بالبر": {
+      "ins_code": "62952165421099192",
+      "isin": "IRO1KALZ00013",
+      "ticker_tsetmc": "بالبر",
+      "company_tsetmc": "کابل البرز",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بترانس": {
+      "ins_code": "46752599569017089",
+      "isin": "IRO1TRNS00013",
+      "ticker_tsetmc": "بترانس",
+      "company_tsetmc": "ایران ترانسفو",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بجهرم": {
+      "ins_code": "33629260529503413",
+      "isin": "IRO3JPPZ00013",
+      "ticker_tsetmc": "بجهرم",
+      "company_tsetmc": "توسعه مولد نیروگاهی جهرم",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بخاور": {
+      "ins_code": "5599691633622269",
+      "isin": "IRO3MLIZ00013",
+      "ticker_tsetmc": "بخاور",
+      "company_tsetmc": "بیمه زندگی خاورمیانه",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "برکت": {
+      "ins_code": "34557241988629814",
+      "isin": "IRO1BRKT00013",
+      "ticker_tsetmc": "برکت",
+      "company_tsetmc": "گروه دارویی برکت (سهامی خاص)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بزاگرس": {
+      "ins_code": "29882244560576007",
+      "isin": "IRO3ZKPZ00013",
+      "ticker_tsetmc": "بزاگرس",
+      "company_tsetmc": "نیروگاه زاگرس کوثر",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بساما": {
+      "ins_code": "41625340598198551",
+      "isin": "IRO3BSMZ00013",
+      "ticker_tsetmc": "بساما",
+      "company_tsetmc": "بیمه سامان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بسویچ": {
+      "ins_code": "47377315952751604",
+      "isin": "IRO1SWIC00013",
+      "ticker_tsetmc": "بسویچ",
+      "company_tsetmc": "پارس سوئیچ",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بشهاب": {
+      "ins_code": "69454539056549106",
+      "isin": "IRO1LAPS00013",
+      "ticker_tsetmc": "بشهاب",
+      "company_tsetmc": "لامپ پارس شهاب",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بفجر": {
+      "ins_code": "46178280540110577",
+      "isin": "IRO1BFJR00013",
+      "ticker_tsetmc": "بفجر",
+      "company_tsetmc": "فجر انرژی خلیج فارس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بموتو": {
+      "ins_code": "22086876724551482",
+      "isin": "IRO1MOTJ00013",
+      "ticker_tsetmc": "بموتو",
+      "company_tsetmc": "موتوژن",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بمولد": {
+      "ins_code": "48261930411425125",
+      "isin": "IRO3FTJZ00013",
+      "ticker_tsetmc": "بمولد",
+      "company_tsetmc": "مولد نیروگاهی تجارت فارس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بمپنا": {
+      "ins_code": "39807886630843041",
+      "isin": "IRO3BMAZ00013",
+      "ticker_tsetmc": "بمپنا",
+      "company_tsetmc": "تولید برق عسلویه مپنا",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بنو": {
+      "ins_code": "54493234408301135",
+      "isin": "IRO3TNIZ00013",
+      "ticker_tsetmc": "بنو",
+      "company_tsetmc": "بیمه تجارت نو",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بنیرو": {
+      "ins_code": "20453828618330936",
+      "isin": "IRO1NIRO00013",
+      "ticker_tsetmc": "بنیرو",
+      "company_tsetmc": "نیرو ترانس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بهپاک": {
+      "ins_code": "12746730665870442",
+      "isin": "IRO3BHPZ00013",
+      "ticker_tsetmc": "بهپاک",
+      "company_tsetmc": "صنعتی بهپاک",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بورس": {
+      "ins_code": "60523145697836739",
+      "isin": "IRO1BORS00013",
+      "ticker_tsetmc": "بورس",
+      "company_tsetmc": "بورس اوراق بهادار تهران(سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بوعلی": {
+      "ins_code": "50247622569476338",
+      "isin": "IRO1BONA00013",
+      "ticker_tsetmc": "بوعلی",
+      "company_tsetmc": "پتروشیمی بوعلی سینا (سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بپاس": {
+      "ins_code": "51971068201094874",
+      "isin": "IRO3BIPZ00013",
+      "ticker_tsetmc": "بپاس",
+      "company_tsetmc": "بیمه پاسارگاد (سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بپویا": {
+      "ins_code": "48517714910707769",
+      "isin": "IRO1POYA00013",
+      "ticker_tsetmc": "بپویا",
+      "company_tsetmc": "دانش بنیان پویا نیرو",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بپیوند": {
+      "ins_code": "64619251116188373",
+      "isin": "IRO3PGRZ00013",
+      "ticker_tsetmc": "بپیوند",
+      "company_tsetmc": "برق و انرژی پیوند گستر پارس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بکاب": {
+      "ins_code": "70219663893822560",
+      "isin": "IRO1JOSH00013",
+      "ticker_tsetmc": "بکاب",
+      "company_tsetmc": "جوشکاب یزد",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بکابل": {
+      "ins_code": "62107151670661969",
+      "isin": "IRO3ABCZ00013",
+      "ticker_tsetmc": "بکابل",
+      "company_tsetmc": "سیم و کابل ابهر",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بکام": {
+      "ins_code": "22382156782768756",
+      "isin": "IRO1KGND00013",
+      "ticker_tsetmc": "بکام",
+      "company_tsetmc": "کارخانجات تولیدی شهید قندی (سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بگیلان": {
+      "ins_code": "71068313834275501",
+      "isin": "IRO3GEDZ00013",
+      "ticker_tsetmc": "بگیلان",
+      "company_tsetmc": "توسعه مسیر برق گیلان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "بیوتیک": {
+      "ins_code": "47973532381204870",
+      "isin": "IRO3IAMZ00013",
+      "ticker_tsetmc": "بیوتیک",
+      "company_tsetmc": "آنتی بیوتیک سازی ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تاپکیش": {
+      "ins_code": "50002340308486819",
+      "isin": "IRO3KPEZ00013",
+      "ticker_tsetmc": "تاپکیش",
+      "company_tsetmc": "تجارت الکترونیک پارسیان کیش",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تاپیکو": {
+      "ins_code": "22560050433388046",
+      "isin": "IRO1PTAP00013",
+      "ticker_tsetmc": "تاپیکو",
+      "company_tsetmc": "سرمایه گذاری نفت و گاز و پتروشیمی تامین (تاپیکو)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تایرا": {
+      "ins_code": "19298748452450329",
+      "isin": "IRO1TRIR00013",
+      "ticker_tsetmc": "تایرا",
+      "company_tsetmc": "تراکتورسازی ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تبرک": {
+      "ins_code": "53204330224889981",
+      "isin": "IRO3TIGZ00013",
+      "ticker_tsetmc": "تبرک",
+      "company_tsetmc": "گروه کارخانجات صنعتی تبرک",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تجلی": {
+      "ins_code": "1301069819790264",
+      "isin": "IRO3TMMZ00013",
+      "ticker_tsetmc": "تجلی",
+      "company_tsetmc": "تجلی توسعه معادن و فلزات",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تفارس": {
+      "ins_code": "31400839654504249",
+      "isin": "IRO3PGOP00013",
+      "ticker_tsetmc": "تفارس",
+      "company_tsetmc": "تامین سرمایه خلیج فارس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تلیسه": {
+      "ins_code": "41781090739318251",
+      "isin": "IRO3TLIZ00013",
+      "ticker_tsetmc": "تلیسه",
+      "company_tsetmc": "دامداری تلیسه نمونه",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تماوند": {
+      "ins_code": "60162288821230099",
+      "isin": "IRO3DIBZ00013",
+      "ticker_tsetmc": "تماوند",
+      "company_tsetmc": "تامین سرمایه دماوند",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تملت": {
+      "ins_code": "11129387075131725",
+      "isin": "IRO1TMLT00013",
+      "ticker_tsetmc": "تملت",
+      "company_tsetmc": "تامین سرمایه بانک ملت",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تنوین": {
+      "ins_code": "25357135030606405",
+      "isin": "IRO1TNOV00013",
+      "ticker_tsetmc": "تنوین",
+      "company_tsetmc": "تامین سرمایه نوین",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "توریل": {
+      "ins_code": "37389789764168256",
+      "isin": "IRO3TORZ00013",
+      "ticker_tsetmc": "توریل",
+      "company_tsetmc": "توکا ریل (سهامی خاص)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "توسن": {
+      "ins_code": "66315581735594751",
+      "isin": "IRO3TOSZ00013",
+      "ticker_tsetmc": "توسن",
+      "company_tsetmc": "توسعه سامانه های نرم افزاری نگین",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تپسی": {
+      "ins_code": "3839324986781871",
+      "isin": "IRO3TASZ00013",
+      "ticker_tsetmc": "تپسی",
+      "company_tsetmc": "پیشگامان فن آوری و دانش آرامیس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تکاردان": {
+      "ins_code": "52932092555708556",
+      "isin": "IRO1KRDN00013",
+      "ticker_tsetmc": "تکاردان",
+      "company_tsetmc": "تامین سرمایه کاردان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تکشا": {
+      "ins_code": "62258804563636993",
+      "isin": "IRO1GSKE00013",
+      "ticker_tsetmc": "تکشا",
+      "company_tsetmc": "گسترش صنایع و خدمات کشاورزی",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تکمبا": {
+      "ins_code": "30719054967088301",
+      "isin": "IRO1COMB00013",
+      "ticker_tsetmc": "تکمبا",
+      "company_tsetmc": "کمباین سازی ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تکنو": {
+      "ins_code": "3654864906585643",
+      "isin": "IRO1TKNO00013",
+      "ticker_tsetmc": "تکنو",
+      "company_tsetmc": "مهندسی تکنوتار",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تکیمیا": {
+      "ins_code": "14825677919842501",
+      "isin": "IRO3KYIZ00013",
+      "ticker_tsetmc": "تکیمیا",
+      "company_tsetmc": "تامین سرمایه کیمیا",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "تیپیکو": {
+      "ins_code": "29758477602878557",
+      "isin": "IRO1DTIP00013",
+      "ticker_tsetmc": "تیپیکو",
+      "company_tsetmc": "سرمایه گذاری دارویی تامین",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثاخت": {
+      "ins_code": "17800036702302776",
+      "isin": "IRO1BSTE00013",
+      "ticker_tsetmc": "ثاخت",
+      "company_tsetmc": "بین المللی توسعه ساختمان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثامان": {
+      "ins_code": "66456062140680461",
+      "isin": "IRO1SGOS00013",
+      "ticker_tsetmc": "ثامان",
+      "company_tsetmc": "سر. سامان گستر اصفهان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثامید": {
+      "ins_code": "18568733593280948",
+      "isin": "IRO1TOOM00013",
+      "ticker_tsetmc": "ثامید",
+      "company_tsetmc": "توسعه و عمران امید",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثباغ": {
+      "ins_code": "68909035712962732",
+      "isin": "IRO3BGHZ00013",
+      "ticker_tsetmc": "ثباغ",
+      "company_tsetmc": "شهر سازی و خانه سازی باغمیشه",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثبهساز": {
+      "ins_code": "14744445176220774",
+      "isin": "IRO1BEKA00013",
+      "ticker_tsetmc": "ثبهساز",
+      "company_tsetmc": "بهساز کاشانه تهران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثتران": {
+      "ins_code": "20926459161497908",
+      "isin": "IRO3PMTZ00013",
+      "ticker_tsetmc": "ثتران",
+      "company_tsetmc": "سرمایه گذاری مسکن تهران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثجنوب": {
+      "ins_code": "60887982279284651",
+      "isin": "IRO3MSJZ00013",
+      "ticker_tsetmc": "ثجنوب",
+      "company_tsetmc": "سرمایه گذاری مسکن جنوب",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثرود": {
+      "ins_code": "18883380772506226",
+      "isin": "IRO3ZNDZ00013",
+      "ticker_tsetmc": "ثرود",
+      "company_tsetmc": "سرمایه گذاری مسکن زاینده رود",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثشاهد": {
+      "ins_code": "63481599728522324",
+      "isin": "IRO1SAHD00013",
+      "ticker_tsetmc": "ثشاهد",
+      "company_tsetmc": "سرمایه گذاری شاهد",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثعمرا": {
+      "ins_code": "15726796686853780",
+      "isin": "IRO3OSHZ00013",
+      "ticker_tsetmc": "ثعمرا",
+      "company_tsetmc": "عمران و توسعه شاهد",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثفارس": {
+      "ins_code": "30852391633490755",
+      "isin": "IRO1OFRS00013",
+      "ticker_tsetmc": "ثفارس",
+      "company_tsetmc": "عمران و توسعه فارس (سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثمسکن": {
+      "ins_code": "3863538898378476",
+      "isin": "IRO1MSKN00013",
+      "ticker_tsetmc": "ثمسکن",
+      "company_tsetmc": "سرمایه گذاری مسکن",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثنوسا": {
+      "ins_code": "32845891587040106",
+      "isin": "IRO1NSTH00013",
+      "ticker_tsetmc": "ثنوسا",
+      "company_tsetmc": "نوسازی و ساختمان تهران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ثپردیس": {
+      "ins_code": "53999651992586159",
+      "isin": "IRO3MPRZ00013",
+      "ticker_tsetmc": "ثپردیس",
+      "company_tsetmc": "سرمایه گذاری مسکن پردیس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "جم": {
+      "ins_code": "32357363984168442",
+      "isin": "IRO1PJMZ00013",
+      "ticker_tsetmc": "جم",
+      "company_tsetmc": "پتروشیمی جم",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "جم پیلن": {
+      "ins_code": "27096851668435724",
+      "isin": "IRO1JPPC00013",
+      "ticker_tsetmc": "جم پیلن",
+      "company_tsetmc": "پلی پروپیلن جم",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حآسا": {
+      "ins_code": "44625249840480397",
+      "isin": "IRO3ASAZ00013",
+      "ticker_tsetmc": "حآسا",
+      "company_tsetmc": "آسیا سیر ارس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حآفرین": {
+      "ins_code": "21432551703060846",
+      "isin": "IRO3RPAZ00013",
+      "ticker_tsetmc": "حآفرین",
+      "company_tsetmc": "ریل پرداز نو آفرین",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حتاید": {
+      "ins_code": "3722699128879020",
+      "isin": "IRO1TAYD00013",
+      "ticker_tsetmc": "حتاید",
+      "company_tsetmc": "خدمات دریایی تاید واتر خاورمیانه",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حتوکا": {
+      "ins_code": "22260326095996531",
+      "isin": "IRO1HTOK00013",
+      "ticker_tsetmc": "حتوکا",
+      "company_tsetmc": "حمل و نقل توکا",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حخزر": {
+      "ins_code": "28253678449273505",
+      "isin": "IRO3KHZZ00013",
+      "ticker_tsetmc": "حخزر",
+      "company_tsetmc": "کشتیرانی دریای خزر (سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حریل": {
+      "ins_code": "5564768007356822",
+      "isin": "IRO3HRLZ00013",
+      "ticker_tsetmc": "حریل",
+      "company_tsetmc": "ریل پرداز سیر",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حسیر": {
+      "ins_code": "13281937213456378",
+      "isin": "IRO3RSKZ00013",
+      "ticker_tsetmc": "حسیر",
+      "company_tsetmc": "ریل سیر کوثر",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حسینا": {
+      "ins_code": "1625149423498289",
+      "isin": "IRO3SMBZ00013",
+      "ticker_tsetmc": "حسینا",
+      "company_tsetmc": "توسعه خدمات دریایی و بندری سینا",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حفارس": {
+      "ins_code": "35424116338766901",
+      "isin": "IRO1HFRS00013",
+      "ticker_tsetmc": "حفارس",
+      "company_tsetmc": "حمل و نقل بین المللی خلیج فارس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حفاری": {
+      "ins_code": "28809886765682162",
+      "isin": "IRO1HSHM00013",
+      "ticker_tsetmc": "حفاری",
+      "company_tsetmc": "حفاری شمال",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حپارسا": {
+      "ins_code": "917857106093847",
+      "isin": "IRO3HPRZ00013",
+      "ticker_tsetmc": "حپارسا",
+      "company_tsetmc": "توسعه حمل و نقل ریلی پارسیان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حپترو": {
+      "ins_code": "16369313804633525",
+      "isin": "IRO1HJPT00013",
+      "ticker_tsetmc": "حپترو",
+      "company_tsetmc": "مهندسی حمل و نقل پتروشیمی",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حپرتو": {
+      "ins_code": "4885314541377431",
+      "isin": "IRO3PBFZ00013",
+      "ticker_tsetmc": "حپرتو",
+      "company_tsetmc": "پرتو بار فرابر خلیج فارس",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "حگهر": {
+      "ins_code": "47756003257788498",
+      "isin": "IRO3GTTZ00013",
+      "ticker_tsetmc": "حگهر",
+      "company_tsetmc": "حمل و نقل ترکیبی مواد معدنی گهر ترابر سیرجان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خاذین": {
+      "ins_code": "42075223783409640",
+      "isin": "IRO1AZIN00013",
+      "ticker_tsetmc": "خاذین",
+      "company_tsetmc": "سایپا آذین",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خاور": {
+      "ins_code": "49270349234092953",
+      "isin": "IRO3IKDP00013",
+      "ticker_tsetmc": "خاور",
+      "company_tsetmc": "ایران خودرو دیزل",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خبرنا": {
+      "ins_code": "25079426576214829",
+      "isin": "IRO3BRNZ00013",
+      "ticker_tsetmc": "خبرنا",
+      "company_tsetmc": "تولیدی برنا باطری",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خبهمن": {
+      "ins_code": "26824673819862694",
+      "isin": "IRO1BHMN00013",
+      "ticker_tsetmc": "خبهمن",
+      "company_tsetmc": "گروه بهمن",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ختراک": {
+      "ins_code": "22903901709044823",
+      "isin": "IRO1RTIR00013",
+      "ticker_tsetmc": "ختراک",
+      "company_tsetmc": "ریخته گری تراکتورسازی ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ختور": {
+      "ins_code": "50185721305191887",
+      "isin": "IRO1RADI00013",
+      "ticker_tsetmc": "ختور",
+      "company_tsetmc": "رادیاتور ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "ختوقا": {
+      "ins_code": "70289374539527245",
+      "isin": "IRO1GHAT00013",
+      "ticker_tsetmc": "ختوقا",
+      "company_tsetmc": "گروه صنعتی قطعات اتومبیل ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خدیزل": {
+      "ins_code": "38084304113529336",
+      "isin": "IRO3DZLZ00013",
+      "ticker_tsetmc": "خدیزل",
+      "company_tsetmc": "بهمن دیزل (سهامی عام)",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خراسان": {
+      "ins_code": "43552974795606067",
+      "isin": "IRO1KRSN00013",
+      "ticker_tsetmc": "خراسان",
+      "company_tsetmc": "پتروشیمی خراسان",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خریخت": {
+      "ins_code": "12752224677923341",
+      "isin": "IRO1RIIR00013",
+      "ticker_tsetmc": "خریخت",
+      "company_tsetmc": "صنایع ریخته گری ایران",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خرینگ": {
+      "ins_code": "45895339414786358",
+      "isin": "IRO1RINM00013",
+      "ticker_tsetmc": "خرینگ",
+      "company_tsetmc": "رینگ سازی مشهد",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خزامیا": {
+      "ins_code": "2589887561569709",
+      "isin": "IRO1ZMYD00013",
+      "ticker_tsetmc": "خزامیا",
+      "company_tsetmc": "زامیاد",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خزر": {
+      "ins_code": "32821908911812078",
+      "isin": "IRO1FNAR00013",
+      "ticker_tsetmc": "خزر",
+      "company_tsetmc": "فنرسازی  زر",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خساپا": {
+      "ins_code": "44891482026867833",
+      "isin": "IRO1SIPA00013",
+      "ticker_tsetmc": "خساپا",
+      "company_tsetmc": "سایپا",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خشرق": {
+      "ins_code": "63915926161403347",
+      "isin": "IRO1KHSH00013",
+      "ticker_tsetmc": "خشرق",
+      "company_tsetmc": "الکتریک خودرو شرق",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    },
+    "خفنر": {
+      "ins_code": "28033133021443774",
+      "isin": "IRO1KFAN00013",
+      "ticker_tsetmc": "خفنر",
+      "company_tsetmc": "فنر سازی خاور",
+      "instrument_kind": "common_equity",
+      "mapping_source": "Fundai tsetmc_id; confirmed by successful TSETMC client-type history",
+      "mapped_at_utc": "2026-12-13T06:13:49.547480+00:00"
+    }
+  }
 }
