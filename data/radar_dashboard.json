@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-19T18:31:30+00:00",
+  "generated_at_utc": "2026-12-19T19:32:19+00:00",
   "dashboard_status": "provisional",
   "title": "رادار بورس ایران",
   "subtitle": "نامزدهای تکنیکال و پوشش شواهد بنیادی؛ نه توصیهٔ خرید",
@@ -25,7 +25,7 @@
     "fundamental_statement_scored_count": 0,
     "fundai_ratio_rows_available": 794,
     "fundai_ratio_snapshot_generated_at_utc": "2026-12-19T17:35:53+00:00",
-    "fundai_ratio_snapshot_age_hours": 0.9,
+    "fundai_ratio_snapshot_age_hours": 1.9,
     "fundai_ratio_matched_count": 664,
     "fundai_ratio_scored_count": 664,
     "fundai_ratio_history_companies": 609,
@@ -34,12 +34,12 @@
     "fundai_ratio_history_scored_count": 514,
     "fundai_ratio_history_snapshot_generated_at_utc": "2026-10-14T12:06:31+00:00",
     "final_credit_grade_count": 0,
-    "high_confidence_count": 108,
-    "money_flow_12m_scored_count": 118,
-    "money_flow_history_requests_attempted": 128,
-    "money_flow_history_responses": 127,
-    "money_flow_12m_verified_in_source": 118,
-    "money_flow_source_status": "verified_12m_history_available",
+    "high_confidence_count": 0,
+    "money_flow_12m_scored_count": 0,
+    "money_flow_history_requests_attempted": 1,
+    "money_flow_history_responses": 0,
+    "money_flow_12m_verified_in_source": 0,
+    "money_flow_source_status": "direct_history_attempted_but_no_12m_coverage",
     "codal_disclosure_links": 23,
     "channel_evidence_rows": 0,
     "project_evidence_rows": 0,
@@ -70,14 +70,14 @@
       "source_url": "https://github.com/Hhh1370/radar-bourse/blob/main/data/radar_validation.json"
     },
     "money_flow": {
-      "generated_at_utc": "2026-12-13T06:13:49.547480+00:00",
+      "generated_at_utc": "2026-12-19T19:29:49.145798+00:00",
       "label": "پول حقیقی/حقوقی ۱۲ماهه",
-      "status": "پوشش ۱۲ماهه تأییدشده برای 118 نماد",
-      "note": "Fundai snapshot tickers with numeric IDs: 774; flow requests attempted: 128; history responses: 127; 12-month histories verified: 118. دریافت تاریخچهٔ پول حقیقی ناموفق: all public TSETMC client-type paths failed: all usable TSETMC hosts failed: request failed: The read operation timed out; old.tsetmc.com: URLError: <urlopen error timed out>; old.t",
+      "status": "هیچ تاریخچهٔ پول حقیقی ۱۲ماهه در این اجرا تأیید نشده",
+      "note": "Fundai snapshot tickers with numeric IDs: 794; flow requests attempted: 1; history responses: 0; 12-month histories verified: 0. دریافت تاریخچهٔ پول حقیقی ناموفق: all public TSETMC client-type paths failed: all usable TSETMC hosts failed: TSETMC mirror request failed: URLError: <urlopen error [Errno -2] Name or service not known>; request fa",
       "source_url": "https://cdn.tsetmc.com/api/ClientType/GetClientTypeHistory/{insCode}"
     },
     "fundamental": {
-      "generated_at_utc": "2026-12-13T06:13:49.547480+00:00",
+      "generated_at_utc": "2026-12-19T19:29:49.145798+00:00",
       "label": "BrsApi / صورت‌های مالی ساختاریافته",
       "status": "ناقص",
       "note": "This mode uses public Codal/Telegram links and attempts direct TSETMC client-type history through the CDN mirror and primary host. A 12-month money-flow score is admitted only when at least 252 sessions, adequate calendar span, fresh dates, and valid real-person values are present. Official financial tables are scored only after they are parsed; otherwise their scores remain unavailable. Provider preflight status: Paid-provider preflight failed; used public-only mode instead. request failed: HTTP Error 403: Forbidden. A key receiving HTTP 402 needs an entitled provider subscription/quota; adding the same key again will not fix access."
@@ -86,14 +86,14 @@
       "generated_at_utc": "2026-12-19T17:35:53+00:00",
       "label": "Fundai · نسبت‌های مالی TTM",
       "status": "نسبت‌های نسبی موجود؛ تحلیل کامل سالانه ناقص",
-      "note": "794 ردیف دریافت شد؛ 664 نماد با جهان تکنیکال تطبیق دارند؛ سن snapshot: 0.9 ساعت. امتیاز از مقایسهٔ صنعتی است و رتبهٔ اعتباری نهایی نیست. ",
+      "note": "794 ردیف دریافت شد؛ 664 نماد با جهان تکنیکال تطبیق دارند؛ سن snapshot: 1.9 ساعت. امتیاز از مقایسهٔ صنعتی است و رتبهٔ اعتباری نهایی نیست. ",
       "source_url": "https://fundai.ir/api/v1/fundamental/financial-ratio-filters/"
     },
     "fundai_ratio_history": {
       "generated_at_utc": "2026-10-14T12:06:31+00:00",
       "label": "Fundai · تاریخچهٔ نسبت‌های مالی",
       "status": "تاریخچهٔ عمومی موجود؛ روند تاریخی مقدماتی",
-      "note": "609 از 609 نماد؛ 11020 ردیف تاریخی؛ سن snapshot: 1590.4 ساعت. فقط دوره‌های دارای نوع گزارش، ماه/روز و سال قبل یکسان مقایسه می‌شوند؛ این تاریخچه جایگزین صورت مالی رسمی نیست.",
+      "note": "609 از 609 نماد؛ 11020 ردیف تاریخی؛ سن snapshot: 1591.4 ساعت. فقط دوره‌های دارای نوع گزارش، ماه/روز و سال قبل یکسان مقایسه می‌شوند؛ این تاریخچه جایگزین صورت مالی رسمی نیست.",
       "source_url": "https://fundai.ir/api/v1/fundamental/financial-ratio-history/"
     },
     "codal_channels": {
@@ -108,7 +108,8 @@
     "دفتر کدال 5338 گزارش/اطلاعیهٔ یکتا نگه می‌دارد؛ اعداد قابل استخراج فعلاً از خلاصهٔ عمومی‌اند؛ در امتیاز مقدماتی تکنیکال‌محور اثر محدود دارند، اما جایگزین صورت مالی رسمی و کیفیت سود ساختاریافته نیستند.",
     "برای صورت‌های مالی ساختاریافته امتیاز بنیادی مستقلی وجود ندارد؛ 664 امتیاز فعلی از نسبت‌های TTM و رتبه‌بندی نسبی Fundai است، نه تحلیل کامل صورت‌های مالی.",
     "تاریخچهٔ نسبت‌های بنیادی فاندای قدیمی یا زمان آن نامشخص است؛ پیش از استفاده، منبع تازه شود.",
-    "پوشش معتبر پول حقیقی فقط برای 118 نماد از 686 نامزد تکنیکال موجود است؛ برای رتبهٔ نهایی کافی نیست.",
+    "هیچ امتیاز پول حقیقی با پوشش ۱۲ماهه در خروجی بنیادی قابل تأیید نیست.",
+    "وضعیت تلاش برای دریافت پول حقیقی: Fundai snapshot tickers with numeric IDs: 794; flow requests attempted: 1; history responses: 0; 12-month histories verified: 0. دریافت تاریخچهٔ پول حقیقی ناموفق: all public TSETMC client-type paths failed: all usable TSETMC hosts failed: TSETMC mirror request",
     "شواهد متنی کافی دربارهٔ طرح‌های توسعه در آرشیو فعلی کم است؛ نبود رکورد، به معنی نبود پروژه نیست.",
     "هنوز امتیاز کمیِ طرح توسعه با هزینه، زمان بهره‌برداری و شواهد گزارش‌سطحیِ اعتبارسنجی‌شده وجود ندارد؛ بنابراین رتبهٔ نهایی صادر نمی‌شود."
   ],
@@ -338,23 +339,22 @@
         "debt_to_assets": 0.534,
         "debt_to_equity": 1.145
       },
-      "money_flow_score": 20.0,
-      "money_flow_status": "شواهد کافی برای ورود پول حقیقی دیده نمی‌شود",
+      "money_flow_score": null,
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
-        "provisional_score": 66.6,
+        "provisional_score": 72.8,
         "provisional_score_label": "امتیاز تلفیقی موقت از چند مؤلفه",
-        "observed_component_mean": 66.6,
-        "provisional_score_available_weight_pct": 85,
+        "observed_component_mean": 72.8,
+        "provisional_score_available_weight_pct": 75,
         "nontechnical_components_available": [
-          "fundamental",
-          "money_flow"
+          "fundamental"
         ],
         "component_scores": {
           "fundamental": 66.9,
           "earnings_quality": null,
           "technical": 74.95,
-          "money_flow": 20.0,
+          "money_flow": null,
           "projects": null
         },
         "component_weights_pct": {
@@ -381,14 +381,14 @@
         "project_score": null,
         "project_score_validated": false,
         "project_score_status": "شاهد متنی هست، اما هزینه/زمان بهره‌برداری/بازده طرح ساختاریافته تأیید نشده",
-        "rating_confidence_score": 78.0,
+        "rating_confidence_score": 68.0,
         "rating_confidence_label": "متوسط؛ داده‌های مهم ناقص",
         "rating_confidence_is_data_coverage_not_profit_probability": true,
         "confidence_factors_pct": {
           "fundamental": 65.0,
           "earnings_quality": 0.0,
           "technical": 100,
-          "money_flow": 100.0,
+          "money_flow": 0.0,
           "projects": 0.0
         },
         "final_rating_eligible": false,
@@ -396,11 +396,10 @@
         "final_credit_grade": null,
         "provisional_input_components": [
           "fundamental",
-          "technical",
-          "money_flow"
+          "technical"
         ]
       },
-      "credit_score": 66.6,
+      "credit_score": 72.8,
       "radar_rank_score": 74.95,
       "radar_rank_components": {
         "technical": 74.95,
@@ -409,17 +408,17 @@
         "codal_summary": null
       },
       "radar_rank_available_weight_pct": 100,
-      "credit_confidence_score": 78.0,
+      "credit_confidence_score": 68.0,
       "credit_confidence_label": "متوسط؛ داده‌های مهم ناقص",
       "final_credit_grade": null,
       "final_rating_status": "موقت؛ رتبهٔ اعتباری نهایی صادر نشده",
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": 252,
-      "money_flow_full_year_coverage": true,
-      "money_flow_latest_date": "2026-12-12",
-      "money_flow_error": "",
+      "money_flow_history_rows": 0,
+      "money_flow_full_year_coverage": false,
+      "money_flow_latest_date": "",
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
       "financial_reports": [
         {
           "title": "اطلاعیه کدال | بورس تریدر 🏷️ #جم_پیلن 🏛️ پتروشیمی جم پیلن 📌 #صورت_های_مالی_میان_دوره_ای 📋 اطلاعات و صورت های مالی میاندوره ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) 🔗 لینک اطلاعیه 📆 ۱۴۰۵/۰۸/۱۹ ۱۸:۵۰:۰۶ ━━━━━━━━━━━━━━━ 🌐 Bourse-Trader.ir 🆔 @CodalBourseTrader 34 views 15:21 📋 اطلاعیه 📕 PDF 📘 Excel 🔗 TSETMC 📊 سابقه",
@@ -634,8 +633,8 @@
         "fundamental_ratio_report_age_days": 88,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
-        "money_flow_scored": true,
-        "money_flow_12m_verified": true,
+        "money_flow_scored": false,
+        "money_flow_12m_verified": false,
         "channel_evidence_count": 4,
         "codal_summary_scored": false,
         "codal_summary_source_confidence": 0.0,
@@ -2558,23 +2557,22 @@
         "debt_to_assets": 0.644,
         "debt_to_equity": 1.808
       },
-      "money_flow_score": 50.0,
-      "money_flow_status": "جریان پول مختلط یا ضعیف",
+      "money_flow_score": null,
+      "money_flow_status": "تاریخچهٔ پول حقیقی تازه‌سازی/اعتبارسنجی نشده",
       "instrument_kind": "common_equity",
       "credit_assessment": {
-        "provisional_score": 66.1,
+        "provisional_score": 68.3,
         "provisional_score_label": "امتیاز تلفیقی موقت از چند مؤلفه",
-        "observed_component_mean": 66.1,
-        "provisional_score_available_weight_pct": 85,
+        "observed_component_mean": 68.3,
+        "provisional_score_available_weight_pct": 75,
         "nontechnical_components_available": [
-          "fundamental",
-          "money_flow"
+          "fundamental"
         ],
         "component_scores": {
           "fundamental": 58.1,
           "earnings_quality": null,
           "technical": 72.0,
-          "money_flow": 50.0,
+          "money_flow": null,
           "projects": null
         },
         "component_weights_pct": {
@@ -2601,14 +2599,14 @@
         "project_score": null,
         "project_score_validated": false,
         "project_score_status": "شاهد متنی هست، اما هزینه/زمان بهره‌برداری/بازده طرح ساختاریافته تأیید نشده",
-        "rating_confidence_score": 78.0,
+        "rating_confidence_score": 68.0,
         "rating_confidence_label": "متوسط؛ داده‌های مهم ناقص",
         "rating_confidence_is_data_coverage_not_profit_probability": true,
         "confidence_factors_pct": {
           "fundamental": 65.0,
           "earnings_quality": 0.0,
           "technical": 100,
-          "money_flow": 100.0,
+          "money_flow": 0.0,
           "projects": 0.0
         },
         "final_rating_eligible": false,
@@ -2616,11 +2614,10 @@
         "final_credit_grade": null,
         "provisional_input_components": [
           "fundamental",
-          "technical",
-          "money_flow"
+          "technical"
         ]
       },
-      "credit_score": 66.1,
+      "credit_score": 68.3,
       "radar_rank_score": 72.0,
       "radar_rank_components": {
         "technical": 72.0,
@@ -2629,17 +2626,17 @@
         "codal_summary": null
       },
       "radar_rank_available_weight_pct": 100,
-      "credit_confidence_score": 78.0,
+      "credit_confidence_score": 68.0,
       "credit_confidence_label": "متوسط؛ داده‌های مهم ناقص",
       "final_credit_grade": null,
       "final_rating_status": "موقت؛ رتبهٔ اعتباری نهایی صادر نشده",
       "earnings_quality_score": null,
       "project_score": null,
       "project_score_validated": false,
-      "money_flow_history_rows": 252,
-      "money_flow_full_year_coverage": true,
-      "money_flow_latest_date": "2026-12-12",
-      "money_flow_error": "",
+      "money_flow_history_rows": 0,
+      "money_flow_full_year_coverage": false,
+      "money_flow_latest_date": "",
+      "money_flow_error": "شناسه یا تاریخچهٔ معتبر پول حقیقی در منبع عمومی در دسترس نیست",
       "financial_reports": [],
       "important_disclosures": [],
       "channel_evidence": [
@@ -2942,8 +2939,8 @@
         "fundamental_ratio_report_age_days": 88,
         "fundamental_ratio_history_available": true,
         "fundamental_ratio_history_used_in_score": true,
-        "money_flow_scored": true,
-        "money_flow_12m_verified": true,
+        "money_flow_scored": false,
+        "money_flow_12m_verified": false,
         "channel_evidence_count": 9,
         "codal_summary_scored": false,
         "codal_summary_source_confidence": 0.0,
