@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T18:58:55+00:00",
+  "generated_at_utc": "2026-12-26T19:57:55+00:00",
   "dashboard_status": "provisional",
   "title": "رادار بورس ایران",
   "subtitle": "نامزدهای تکنیکال و پوشش شواهد بنیادی؛ نه توصیهٔ خرید",
@@ -25,7 +25,7 @@
     "fundamental_statement_scored_count": 0,
     "fundai_ratio_rows_available": 795,
     "fundai_ratio_snapshot_generated_at_utc": "2026-12-26T18:02:01+00:00",
-    "fundai_ratio_snapshot_age_hours": 0.9,
+    "fundai_ratio_snapshot_age_hours": 1.9,
     "fundai_ratio_matched_count": 659,
     "fundai_ratio_scored_count": 659,
     "fundai_ratio_history_companies": 609,
@@ -70,14 +70,14 @@
       "source_url": "https://github.com/Hhh1370/radar-bourse/blob/main/data/radar_validation.json"
     },
     "money_flow": {
-      "generated_at_utc": "2026-12-19T19:29:49.145798+00:00",
+      "generated_at_utc": "2026-12-26T19:55:07.949460+00:00",
       "label": "پول حقیقی/حقوقی ۱۲ماهه",
       "status": "هیچ تاریخچهٔ پول حقیقی ۱۲ماهه در این اجرا تأیید نشده",
-      "note": "Fundai snapshot tickers with numeric IDs: 794; flow requests attempted: 1; history responses: 0; 12-month histories verified: 0. دریافت تاریخچهٔ پول حقیقی ناموفق: all public TSETMC client-type paths failed: all usable TSETMC hosts failed: TSETMC mirror request failed: URLError: <urlopen error [Errno -2] Name or service not known>; request fa",
+      "note": "Fundai snapshot tickers with numeric IDs: 795; flow requests attempted: 1; history responses: 0; 12-month histories verified: 0. دریافت تاریخچهٔ پول حقیقی ناموفق: all public TSETMC client-type paths failed: all usable TSETMC hosts failed: TSETMC mirror request failed: URLError: <urlopen error [Errno -2] Name or service not known>; request fa",
       "source_url": "https://cdn.tsetmc.com/api/ClientType/GetClientTypeHistory/{insCode}"
     },
     "fundamental": {
-      "generated_at_utc": "2026-12-19T19:29:49.145798+00:00",
+      "generated_at_utc": "2026-12-26T19:55:07.949460+00:00",
       "label": "BrsApi / صورت‌های مالی ساختاریافته",
       "status": "ناقص",
       "note": "This mode uses public Codal/Telegram links and attempts direct TSETMC client-type history through the CDN mirror and primary host. A 12-month money-flow score is admitted only when at least 252 sessions, adequate calendar span, fresh dates, and valid real-person values are present. Official financial tables are scored only after they are parsed; otherwise their scores remain unavailable. Provider preflight status: Paid-provider preflight failed; used public-only mode instead. request failed: HTTP Error 403: Forbidden. A key receiving HTTP 402 needs an entitled provider subscription/quota; adding the same key again will not fix access."
@@ -86,14 +86,14 @@
       "generated_at_utc": "2026-12-26T18:02:01+00:00",
       "label": "Fundai · نسبت‌های مالی TTM",
       "status": "نسبت‌های نسبی موجود؛ تحلیل کامل سالانه ناقص",
-      "note": "795 ردیف دریافت شد؛ 659 نماد با جهان تکنیکال تطبیق دارند؛ سن snapshot: 0.9 ساعت. امتیاز از مقایسهٔ صنعتی است و رتبهٔ اعتباری نهایی نیست. ",
+      "note": "795 ردیف دریافت شد؛ 659 نماد با جهان تکنیکال تطبیق دارند؛ سن snapshot: 1.9 ساعت. امتیاز از مقایسهٔ صنعتی است و رتبهٔ اعتباری نهایی نیست. ",
       "source_url": "https://fundai.ir/api/v1/fundamental/financial-ratio-filters/"
     },
     "fundai_ratio_history": {
       "generated_at_utc": "2026-10-14T12:06:31+00:00",
       "label": "Fundai · تاریخچهٔ نسبت‌های مالی",
       "status": "تاریخچهٔ عمومی موجود؛ روند تاریخی مقدماتی",
-      "note": "609 از 609 نماد؛ 11020 ردیف تاریخی؛ سن snapshot: 1758.9 ساعت. فقط دوره‌های دارای نوع گزارش، ماه/روز و سال قبل یکسان مقایسه می‌شوند؛ این تاریخچه جایگزین صورت مالی رسمی نیست.",
+      "note": "609 از 609 نماد؛ 11020 ردیف تاریخی؛ سن snapshot: 1759.9 ساعت. فقط دوره‌های دارای نوع گزارش، ماه/روز و سال قبل یکسان مقایسه می‌شوند؛ این تاریخچه جایگزین صورت مالی رسمی نیست.",
       "source_url": "https://fundai.ir/api/v1/fundamental/financial-ratio-history/"
     },
     "codal_channels": {
@@ -109,7 +109,7 @@
     "برای صورت‌های مالی ساختاریافته امتیاز بنیادی مستقلی وجود ندارد؛ 659 امتیاز فعلی از نسبت‌های TTM و رتبه‌بندی نسبی Fundai است، نه تحلیل کامل صورت‌های مالی.",
     "تاریخچهٔ نسبت‌های بنیادی فاندای قدیمی یا زمان آن نامشخص است؛ پیش از استفاده، منبع تازه شود.",
     "هیچ امتیاز پول حقیقی با پوشش ۱۲ماهه در خروجی بنیادی قابل تأیید نیست.",
-    "وضعیت تلاش برای دریافت پول حقیقی: Fundai snapshot tickers with numeric IDs: 794; flow requests attempted: 1; history responses: 0; 12-month histories verified: 0. دریافت تاریخچهٔ پول حقیقی ناموفق: all public TSETMC client-type paths failed: all usable TSETMC hosts failed: TSETMC mirror request",
+    "وضعیت تلاش برای دریافت پول حقیقی: Fundai snapshot tickers with numeric IDs: 795; flow requests attempted: 1; history responses: 0; 12-month histories verified: 0. دریافت تاریخچهٔ پول حقیقی ناموفق: all public TSETMC client-type paths failed: all usable TSETMC hosts failed: TSETMC mirror request",
     "هنوز امتیاز کمیِ طرح توسعه با هزینه، زمان بهره‌برداری و شواهد گزارش‌سطحیِ اعتبارسنجی‌شده وجود ندارد؛ بنابراین رتبهٔ نهایی صادر نمی‌شود."
   ],
   "methodology": {
